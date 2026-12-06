@@ -186,6 +186,8 @@ Frameworks that are smaller than ~10KB.
 
 ## Utility-based
 
+- [Kerf](https://kerfcss.dev) - Design-system words in an `s=` attribute, compiled to only the CSS a page uses; the build fails on off-scale values, WCAG contrast, tap targets and missing labels.
+
 - [**Tailwind CSS**](https://tailwindcss.com) - Utility-first CSS framework for rapid UI development.  
   ![](https://img.shields.io/github/stars/tailwindlabs/tailwindcss.svg?style=social&label=Star)
   [Docs](https://tailwindcss.com/docs),
