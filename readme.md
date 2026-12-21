@@ -62,6 +62,12 @@ Frameworks that use semantic HTML and do not rely on classes.
   [Repo](https://github.com/yegor256/tacit/)
   | #SCSS
 
+  - [Peak CSS](https://peakcss.com) - Class-light semantic CSS framework with single-hue OKLCH palettes and zero-JS native components.
+    ![](https://img.shields.io/github/stars/instacks/peak.svg?style=social&label=Star)
+    [Demo](https://peakcss.com/examples),
+    [Repo](https://github.com/instacks/peak/)
+  | #CSS
+
 
 ## Very Lightweight
 
