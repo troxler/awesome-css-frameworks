@@ -136,6 +136,12 @@ Frameworks that are smaller than ~10KB.
   [Repo](https://github.com/fomantic/fomantic-ui/)
   | #LESS
 
+- [**Basecoat**](https://basecoatui.com) - shadcn/ui components for any web stack.
+![](https://img.shields.io/github/stars/hunvreus/basecoat.svg?style=social&label=Star)
+[Docs](https://basecoatui.com),
+[Repo](https://github.com/hunvreus/basecoat)
+ | #CSS
+
 - [**Cirrus**](https://cirrus-ui.netlify.app/) - Component and utility centric SCSS framework designed for rapid prototyping.  
   ![](https://img.shields.io/github/stars/spiderpig86/Cirrus.svg?style=social&label=Star)
   [Demo](https://cirrus-ui.netlify.app/getting-started/examples),
