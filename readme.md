@@ -81,6 +81,13 @@ Frameworks that are smaller than ~10KB.
   [Repo](https://github.com/franciscop/picnic)
   | #SCSS
 
+- [**Slate UI Kit**](https://smartkamel.github.io/slate-ui-kit/) - Zero dependency three layer CSS design token system and accessible vanilla JS developer UI kit (5.2 KB gzipped).  
+  ![](https://img.shields.io/github/stars/Smartkamel/slate-ui-kit.svg?style=social&label=Star)
+  [Demo](https://smartkamel.github.io/slate-ui-kit/),
+  [Docs](https://github.com/Smartkamel/slate-ui-kit#readme),
+  [Repo](https://github.com/Smartkamel/slate-ui-kit)
+  | #CSS
+
 
 ## General Purpose
 
