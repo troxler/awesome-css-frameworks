@@ -169,6 +169,12 @@ Frameworks that are smaller than ~10KB.
   [Repo](https://github.com/jonathanharrell/hiq/)
   | #PostCSS
 
+- [**Fylgja CSS**](https://fylgja.dev/) - Modular and lightweight CSS companion, built on a class-less base, design tokens and utilities.  
+  ![](https://img.shields.io/github/stars/fylgja/fylgja.svg?style=social&label=Star)
+  [Docs](https://fylgja.dev/docs/),
+  [Repo](https://github.com/fylgja/fylgja)
+  | #CSS #SCSS
+
 
 ## Material Design
 
