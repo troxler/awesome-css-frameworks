@@ -32,6 +32,7 @@ Feel free to [contribute](https://github.com/troxler/awesome-css-frameworks/blob
 - [**Natural Selection**](https://github.com/frontaid/natural-selection) - Collection of best-practice CSS selectors.  
   ![](https://img.shields.io/github/stars/frontaid/natural-selection.svg?style=social&label=Star)
   | #CSS
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md specs, color/font tokens, and Tailwind v4 variables from any webpage.
 
 
 ## Class-less
